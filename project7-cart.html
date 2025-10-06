@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+            margin-top: 10px;
+        }
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #003366;
+            margin-left: 38px;
+        }
+        .menu {
+            display: flex;
+            gap: 20px;
+            margin-left: 200px;
+        }
+        .menu a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .menu a:hover {
+            font-weight: 600;
+            color: #003366;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            border-radius: 25px;
+            padding: 5px 10px;
+            margin-right: 35px;
+        }
+        .search-box input {
+            border: none;
+            outline: none;
+            padding: 5px;
+        }
+        .icons {
+            display: flex;
+            gap: 15px;
+            font-size: 18px;
+            color: #333;
+            margin-right: 50px;
+        }
+        .icons i {
+            cursor: pointer;
+        }
+        .icons button{
+            border-radius: 50%;
+            background-color: white;
+            border: 1px solid #ccc;
+
+        }
+        .right-side {
+            display: flex;
+            align-items: center;
+        }
+        .check{
+            border: 1px solid #c7c4c4;
+            border-radius: 6px;
+            width: 350px;
+            height: 260px;
+            margin-top: 30px;
+            margin-left: 920px;
+        }
+        .ch{
+            margin-left: 25px;
+            margin-top: 28px;
+            font-weight:700 ;
+            font-size: larger;
+            font-family:'Arial Narrow Bold', sans-serif;
+        }
+        .ch1{
+            display: flex;
+            margin-top: 23px;
+            margin-left: 25px;
+            font-family: sans-serif;
+            font-size: 16px;
+            gap: 143px;
+        }
+        .ch1 p{
+            margin-top: 1px;
+            font-weight: 600;
+        }
+        .ch2{
+            display: flex;
+            margin-top: 10px;
+            margin-left: 25px;
+            font-family: sans-serif;
+            font-size: 16px;
+            gap: 176px;
+        }
+        .ch2 p{
+            margin-top: 1px;
+            font-weight: 600;
+        }
+        .ch3{
+            display: flex;
+            margin-top: 10px;
+            margin-left: 25px;
+            font-family: sans-serif;
+            font-size: 16px;
+            gap: 124px;
+        }
+        .ch3 p{
+            margin-top: 1px;
+            color: rgb(14, 185, 14);
+            font-weight: 600;
+        }
+        .ch4{
+            display: flex;
+            margin-top: 17px;
+            margin-left: 25px;
+            font-family: sans-serif;
+            font-size: 16px;
+            gap: 137px;
+            font-weight: bold;
+        }
+        .ch4 p{
+            margin-top: 1px;
+        }
+        .cb button{
+            width: 352px;
+            height: 40px;
+            margin-left: 921px;
+            margin-top: 10px;
+            background-color: #003366;
+            color: white;
+            font-size: 16px;
+            font-family:'Arial Narrow Bold', sans-serif;
+            font-weight:500 ;
+            border-radius: 6px;
+        }
+        .cb1{
+            margin-left: 1006px;
+            margin-top: 30px;
+            font-size: 14px;
+            font-family:'Arial Narrow Bold', sans-serif;
+            color: #616060;
+        }
+        .cart {
+            margin-top: -350px;
+            margin-left: 38px;
+            align-items: center;
+            background: none;
+            width: 200px;
+            height: 80px;
+        }
+        .ca {
+            font-size: 35px;
+            font-weight: bold;
+            color: #0a0a0a;
+            margin-left: 40px;
+            font-family: 'popins',sans-serif;
+        }
+        .h {
+            display: flex;
+            gap: 10px;
+            margin-left: 42px;
+            margin-top: 13px;
+        }
+        .h a {
+            text-decoration: none;
+            color: black;
+            font-weight: 450;
+            font-size: 14px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .h a:hover {
+            font-weight: 600;
+            color: #003366;
+        }
+        .bd1{
+            border: 1px solid #d3d1cf;
+            width: 810px;
+            height: 255px;
+            margin-top: 15px;
+            margin-left: 80px;
+            border-radius: 8px;
+        }
+        .bd2{
+            border: 1px solid #d3d1cf;
+            width: 810px;
+            height: 255px;
+            margin-top: 15px;
+            margin-left: 80px;
+            border-radius: 8px;
+        }
+        .bd3{
+            border: 1px solid #d3d1cf;
+            width: 810px;
+            height: 255px;
+            margin-top: 15px;
+            margin-left: 80px;
+            border-radius: 8px;
+        }
+        
+        .details{
+            margin-left: 250px;
+            margin-top: -200px;
+        }
+        .details .a{
+            font-size: 22px;
+            font-weight: bold;
+            font-family: sans-serif;
+            
+        }
+        .quantity-box {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #131414;
+            border-radius: 5px;
+            margin-top: 20px;
+
+        }
+        .quantity-box button {
+            background: none;
+            border: none;
+            font-size: 22px;
+            width: 20px;
+            height: 40px;
+            cursor: pointer;
+            color: #0d0d0e;
+            margin-top: -6px;
+        }
+        .quantity-box input {
+            width: 40px;
+            text-align: center;
+            border: none;
+            font-size: 18px;
+            outline: none;
+        }
+        .details .e{
+            display: flex;
+            gap: 15px;
+            margin-top: 13px;
+            font-family: sans-serif;
+        }
+        .details .e1{
+            font-weight: bolder;
+            font-size: 26px;
+        }
+        .details .e2{
+            font-size: small;
+            margin-top: 10px;
+            color: #333;
+        }
+        .details .e3{
+            font-size: small;
+            font-weight: 700;
+            margin-top: 10px
+        }
+        .g button{
+            width: 169px;
+            height: 40px;
+            margin-top: 15px;
+            background-color: white;
+            border-color: red;
+            color: rgb(196, 15, 15);
+            font-size: 16px;
+            font-family:'Arial Narrow Bold', sans-serif;
+            font-weight:500 ;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        
+        .detail2{
+            margin-left: -18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="topbar">
+            <div class="logo">Fragranza</div>
+            <div class="menu">
+                <a href="project3-home.html">Home</a>
+                <a href="project4-product.html">Products</a>
+                <a href="#">Gifting</a>
+                <a href="project8-about.html">About</a>
+            </div>
+            <div class="right-side">
+                <div class="search-box">
+                    <i class="fa fa-search"></i>
+                    <input type="text" placeholder="Search Here">
+                </div>
+                <div class="icons">
+                    <a href="project7-cart.html"><button><i class="fa fa-shopping-cart"></i></button></a>
+                    <button><i class="fa-regular fa-bell"></i></button>
+                    <button><i class="fa-regular fa-user"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="check">
+            <div class="ch">Check Out</div>
+            <div class="ch1">Price (3 item) 
+                <p> 3,097</p>
+            </div>
+            <div class="ch2">Discount
+                <p>Rs 4,404</p>
+            </div>
+            <div class="ch3">Delivery Charge
+                <p>Free</p>
+            </div>
+            <div class="ch4">Total Amount
+                <p>Rs 3,493
+            </div>
+        </div>
+        <div class="cb">
+            <a href="project6-payment.html"><button>Proceed to Buy</button></a>
+            <div class="cb1">
+                Safe and Secure Payments. Easy <br>
+                returns.100% Authentic products.
+            </div>
+        </div>
+        <div class="cart">
+            <div class="ca">
+                Cart
+            </div>
+            <div class="h">
+                <a href="#">Home ></a>
+                <a href="#">Cart</a>
+            </div>
+        </div>
+        <div class="bd1">
+            <div class="perfume">
+                <img src="Frame 133.png" width="230px" height="208px" style="margin-top: 18px;" >
+            </div>
+            <div class="details">
+                <div class="a">
+                    Autograph eau de parfum 100ml for men
+                </div>
+                <div class="quantity-box">
+                    <button>-</button>
+                    <input type="text" value="1">
+                    <button style="margin-right: 9px;">+</button>
+                </div>
+                <div class="e">
+                    <div class="e1">Rs 899</div>
+                    <div class="e2"><del>Rs 2000</del></div>
+                    <div class="e3" style="color: #237724;"><strong>61%off</strong></div>
+                </div>
+                <div class="f">
+
+                </div>
+                <div class="g">
+                    <button class="g1" >Delete</button>
+                    <button class="g2" style="margin-left: 10px;border-color:black;color:#0a0a0a">Share</button>
+                    <a href="project6-payment.html"><button class="g3" style="margin-left: 10px;background-color:#003366;border-color:#003366;color:white">Buy</button></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bd2">
+            <div class="perfume">
+                <img src="Frame 133 (2).png" width="230px" height="208px" style="margin-top: 18px;" >
+            </div>
+            <div class="details">
+                <div class="a">
+                    Autograph eau de parfum 100ml for men
+                </div>
+                <div class="quantity-box">
+                    <button>-</button>
+                    <input type="text" value="1">
+                    <button style="margin-right: 9px;">+</button>
+                </div>
+                <div class="e">
+                    <div class="e1">Rs 899</div>
+                    <div class="e2"><del>Rs 2000</del></div>
+                    <div class="e3" style="color: #237724;"><strong>61%off</strong></div>
+                </div>
+                <div class="f">
+
+                </div>
+                <div class="g">
+                    <button class="g1" >Delete</button>
+                    <button class="g2" style="margin-left: 10px;border-color:black;color:#0a0a0a">Share</button>
+                    <a href="project6-payment.html"><button class="g3" style="margin-left: 10px;background-color:#003366;border-color:#003366;color:white">Buy</button></a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="bd3">
+            <div class="perfume">
+                <img src="Frame 133 (3).png" width="230px" height="208px" style="margin-top: 18px;" >
+            </div>
+            <div class="details">
+                <div class="a">
+                    Autograph eau de parfum 100ml for men
+                </div>
+                <div class="quantity-box">
+                    <button>-</button>
+                    <input type="text" value="1">
+                    <button style="margin-right: 9px;">+</button>
+                </div>
+                <div class="e">
+                    <div class="e1">Rs 899</div>
+                    <div class="e2"><del>Rs 2000</del></div>
+                    <div class="e3" style="color: #237724;"><strong>61%off</strong></div>
+                </div>
+                <div class="g">
+                    <button class="g1" >Delete</button>
+                    <button class="g2" style="margin-left: 10px;border-color:black;color:#0a0a0a">Share</button>
+                    <a href="project6-payment.html"><button class="g3" style="margin-left: 10px;background-color:#003366;border-color:#003366;color:white">Buy</button></a>
+                </div>
+            </div>
+        </div>
+        <div class="detail2" style="margin-top: 40px;">
+            <img src="Footer.png" width="100%" height="339px">
+        </div>
+    </div>
+</body>
+</html>
